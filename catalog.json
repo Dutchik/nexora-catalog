@@ -1,4 +1,33 @@
 {
   "schemaVersion": 1,
-  "apps": []
+  "apps": [
+    {
+      "id": "app.nexora.ios",
+      "bundleIdentifier": "app.nexora.ios",
+      "version": "1.0",
+      "name": "NEXORA",
+      "minimumIOSVersion": "17.0",
+      "description": "GitHubのカタログからアプリを入手できるストアアプリです。このIPAは未署名のため、導入前に自分の証明書で署名してください。",
+      "iconURL": "https://raw.githubusercontent.com/Dutchik/nexora-catalog/main/icons/app.nexora.ios.auto.png",
+      "downloadURL": "https://github.com/Dutchik/nexora-catalog/releases/download/nexora-1.0/NEXORA.ipa",
+      "sha256": "f411b4baec14136bdef40f32da9d39f6bfd7520ee27afd0e99a14bb9d765db6c",
+      "fileSize": 194324,
+      "updatedAt": "2026-12-24T08:46:40Z",
+      "manifestURL": null
+    },
+    {
+      "id": "app.nexora.memo",
+      "bundleIdentifier": "app.nexora.memo",
+      "version": "1.0",
+      "name": "メモ",
+      "minimumIOSVersion": "17.0",
+      "description": "NEXORAの動作確認用のシンプルなメモアプリです。このIPAは未署名のため、導入前に自分の証明書で署名してください。",
+      "iconURL": "https://raw.githubusercontent.com/Dutchik/nexora-catalog/main/icons/app.nexora.memo.auto.png",
+      "downloadURL": "https://github.com/Dutchik/nexora-catalog/releases/download/memo-1.0/NexoraMemo.ipa",
+      "sha256": "ffe85d83e6b4cedd074abd4602d505e01d198612bf61aac487a1bf72036545b6",
+      "fileSize": 32717,
+      "updatedAt": "2026-12-24T08:46:44Z",
+      "manifestURL": null
+    }
+  ]
 }
