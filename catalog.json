@@ -4,30 +4,30 @@
     {
       "id": "app.nexora.ios",
       "bundleIdentifier": "app.nexora.ios",
-      "version": "1.0",
+      "version": "1.0.1",
       "name": "NEXORA",
       "minimumIOSVersion": "17.0",
-      "description": "GitHubのカタログからアプリを入手できるストアアプリです。このIPAは未署名のため、導入前に自分の証明書で署名してください。",
+      "description": "GitHubのカタログからアプリを入手できるストアアプリです。登録済みの端末に直接インストールできます。",
       "iconURL": "https://raw.githubusercontent.com/Dutchik/nexora-catalog/main/icons/app.nexora.ios.auto.png",
-      "downloadURL": "https://github.com/Dutchik/nexora-catalog/releases/download/nexora-1.0/NEXORA.ipa",
-      "sha256": "4c6116503e5ba9f1c0ea719a0590d1de9452163cd769867f17cb3efeae566c89",
-      "fileSize": 292636,
-      "updatedAt": "2026-12-24T08:50:00Z",
-      "manifestURL": null
+      "downloadURL": "https://github.com/Dutchik/nexora-catalog/releases/download/nexora-1.0.1/NEXORA.ipa",
+      "sha256": "4330d79ecd9e7dfb13ba52adeffad8d044f637e7a7b8cf6532beb7ce95cbbff3",
+      "fileSize": 307023,
+      "updatedAt": "2026-12-24T08:56:06Z",
+      "manifestURL": "https://raw.githubusercontent.com/Dutchik/nexora-catalog/main/manifests/app.nexora.ios.plist"
     },
     {
       "id": "app.nexora.memo",
       "bundleIdentifier": "app.nexora.memo",
-      "version": "1.0",
+      "version": "1.0.1",
       "name": "メモ",
       "minimumIOSVersion": "17.0",
-      "description": "NEXORAの動作確認用のシンプルなメモアプリです。このIPAは未署名のため、導入前に自分の証明書で署名してください。",
+      "description": "NEXORAの動作確認用のシンプルなメモアプリです。登録済みの端末に直接インストールできます。",
       "iconURL": "https://raw.githubusercontent.com/Dutchik/nexora-catalog/main/icons/app.nexora.memo.auto.png",
-      "downloadURL": "https://github.com/Dutchik/nexora-catalog/releases/download/memo-1.0/NexoraMemo.ipa",
-      "sha256": "f07d6ce8e81d1afda81811b87a2bd33a64bc5ac05869f5754c312ce133abc78f",
-      "fileSize": 103701,
-      "updatedAt": "2026-12-24T08:50:00Z",
-      "manifestURL": null
+      "downloadURL": "https://github.com/Dutchik/nexora-catalog/releases/download/memo-1.0.1/NexoraMemo.ipa",
+      "sha256": "882c3405c8df549157dfa06eb6e65bb7f7d89390349f132b0f2f6e176754618e",
+      "fileSize": 117144,
+      "updatedAt": "2026-12-24T08:56:06Z",
+      "manifestURL": "https://raw.githubusercontent.com/Dutchik/nexora-catalog/main/manifests/app.nexora.memo.plist"
     }
   ]
 }
