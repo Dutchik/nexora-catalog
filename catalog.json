@@ -28,6 +28,20 @@
       "fileSize": 117144,
       "updatedAt": "2026-12-24T08:56:06Z",
       "manifestURL": "https://raw.githubusercontent.com/Dutchik/nexora-catalog/main/manifests/app.nexora.memo.plist"
+    },
+    {
+      "id": "app.nexora.study",
+      "bundleIdentifier": "app.nexora.study",
+      "version": "1.0",
+      "name": "周回ノート",
+      "minimumIOSVersion": "17.0",
+      "description": "問題集ごとに解いた時間と正誤を記録し、完成度・周回数・復習日を管理する学習アプリです。分野別の勉強時間を、日・週・月・年で確認できます。登録済みの端末に直接インストールできます。",
+      "iconURL": "https://raw.githubusercontent.com/Dutchik/nexora-catalog/main/icons/app.nexora.study.auto.png",
+      "downloadURL": "https://github.com/Dutchik/nexora-catalog/releases/download/study-1.0/StudyLaps.ipa",
+      "sha256": "4a37268290f6a6b798660ed7524ea9d55b355204e34e1a353b4a1de845479455",
+      "fileSize": 517406,
+      "updatedAt": "2026-12-24T09:19:11Z",
+      "manifestURL": "https://raw.githubusercontent.com/Dutchik/nexora-catalog/main/manifests/app.nexora.study.plist"
     }
   ]
 }
