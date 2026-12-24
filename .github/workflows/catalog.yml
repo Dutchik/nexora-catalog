@@ -4,6 +4,7 @@ on:
   release:
     types: [published, edited, unpublished, deleted]
   push:
+    branches: ["**"]  # タグの作成では動かさない
     paths: ["apps/**", "icons/**", "scripts/**"]
   workflow_dispatch:
 
