@@ -2,6 +2,8 @@
 
 NEXORAのStore画面に表示するアプリの配布元です。
 
+iPhoneのSafariで https://dutchik.github.io/nexora-catalog/ を開くと、NEXORAをインストールできます(プロファイルに登録済みの端末のみ)。
+
 ## アプリを追加する
 
 1. GitHubの **Releases → Draft a new release** を開く
